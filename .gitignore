@@ -1,0 +1,22 @@
+# OS & build artifacts
+.DS_Store
+*.tsbuildinfo
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Local secrets & runtime storage
+.env
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+storage/

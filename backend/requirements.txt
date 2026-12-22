@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+sqlalchemy>=2.0.36
+psycopg[binary]>=3.2.0
+alembic>=1.14.0
+pydantic-settings>=2.6.0
+pwdlib[argon2]>=0.2.1
+PyJWT>=2.10.0
+cryptography>=44.0.0
+python-docx>=1.1.2
+pymupdf>=1.25.0
+python-multipart>=0.0.18
+pycrdt>=0.10.0
+pytest>=8.3.0
+httpx>=0.28.0
